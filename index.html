@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HAKOD</title>
     <style>
-        @media (min-width: 900px) {
+        @media (min-width: 1001px) {
         body {
             background-color: whitesmoke;
         }
@@ -26,33 +26,233 @@
         #hako {
             text-align: center;
             margin-top: 13%;
-            font-size: 3vw;
+            font-size: 4vw;
+            animation-duration: 2s;
             animation-name: hakod;
+            text-shadow: 2px 2px 2px black; 
         }
 
         @keyframes hakod {
-            0% {
-                opacity: 0%;
-            }
+           from {
+            margin-top: 9%;
+           }
 
-            5% {
-                opacity: 5%;
-            }
-
-            100% {
-                opacity: 100%;
-            }
+           to {
+            margin-top: 13%;
+           }
                 
             
         }
+
+        .di2 {
+            width: 100%;
+            height: 2vw;
+            background-color: black;
+            margin-top: 0%;
+            cursor: pointer;
+        }
+
+        .p2 {
+            color: white;
+            font-size: 1.2vw;
+            display: flex;
+            justify-content: center;
+            margin-top: 0.5%;
+        }
+
+        .di3 {
+            width: 100%;
+            height: 2vw;
+            background-color: black;
+            margin:0;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.5s 0.5s; /* 나중에 응용하기 */
+        }
+
+        .di2:hover .di3 {
+            display: block;
+            opacity: 1;
+            transition-delay: 0s;
+        }
+        
+
+       /* #one {
+            border-radius: 1rem;
+            width: 50vw;
+            height: 30vh;
+            margin-left: 25%;
+            animation-name: hdh;
+            animation-duration: 1s;
+
+        }
+            */
+
+        #hdf {
+            text-align: center;
+            margin-top: -4%;
+            font-size: 3vw;
+        }
+
+        #hdhd {
+            text-align: center;
+            font-size: 2vw;
+            margin-top: -8%;
+        }
+        @keyframes hdh {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        #dd {
+            background-color: white;
+            width: 100%;
+            height: 15vw;
+            margin-bottom: 5%;
+            overflow: scroll;
+            display: inline-block;
+            border: black, 0.1vw, solid;
+            border-radius: 1rem;
+        }
+
+        .imgee {
+            height: 14vw;
+            width: 12vw;
+            border: white, 0.4vw, solid;
+            cursor: pointer;
+        }
+
+        #two {
+            text-align: center;
+            margin-top: -7%;
+            font-size: 2vw;
+        }
+
+        .cir {
+            height: 100%;
+            width: 2vw;
+            background-color: black;
+        }
+
+        #ow {
+            margin-top: 20%;
+            margin-bottom: -2%;
+            font-size: 3vw;
+        }
+
+        #pls {
+            font-size: 3vw;
+        }
+
+        #hello {
+            width: 50vw;
+            height: 22vw;
+            margin-left: 25%;
+            border-radius: 1rem;
+            display: flex;
+            
+        }
+        #hed {
+            width: 100%;
+            height: 22vw;
+            background-color:beige;
+            border-radius: 1rem;
+            box-shadow: 0px 0px 20px black;
+        }
+
+        #wilf {
+           font-size: 3vw;
+           margin-top: 10%;
+        }
+
+        #gogo {
+            width: 7vw;
+            height: 2vw;
+            background-color: black;
+            border: solid, 0.1vw, black;
+            border-radius: 0.5rem;
+            text-align: center;
+            margin-left: 90%;
+            margin-bottom: 1%;
+            font-size: 1.2vw; /*나중에 transition 배워오기*/
+        }
+
+
+       
+
+       
+            
+        
+
+        #sel {
+            margin: auto;
+            color: white;
+            cursor: pointer;
+        }
+
+        
+
+
+
+       
+
+      
+
+
     }
 
     </style>
 </head>
 <body>
+    
+    <div class="di2">
+        <p class="p2"><strong>HAKOD 중요 소식</strong></p> 
+        <div class="di3" href="#"><p class="p2"><strong>HAKOD 사전 예약 안내</strong></p></div>
+    </div>
+    <div class="cir"></div>
+    <div>
     <h1>HAKOD</h1>
+    <div id="rog">
+    <!--<img src="hakod.jpg" alt="HAKOD 로고를 로딩중" id="rogo"> 나중에 피드백 받고 로고 넣기 -->
+    </div>
+    </div>
     <hr class="hr1">
     <h2 id="hako">HAKOD, 당신이 원하는 티셔츠</h2>
+    
+
+
+    
+        <h4 id="hdf">"HAKOD에 오신것을 환영합니다"</h4>
+        
+    
+    
+    <h2 id="ow">HAKOD, 오직 간편함만</h2>
+    <div id="gogo" href="#"><strong><p id="sel">구매하기</p></strong></div>
+    <div id="dd">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+    </div>
+    <h2 id="pls">HAKOD, 다양한 티셔츠</h2>
+    <div id="hed">
+    <img src="임시.jpg" alt="이미지 로딩중" id="hello"> <!--여기에 티셔츠 모아 놓은 사진-->
+    </div>
+
+    <h2 id="wilf">HAKOD 사전 예약 안내</h2>
+    <!--나중에 여기 사전 예약 안내 만들기-->
+    <hr>
+        
+
+
     <script>
 
     </script>
