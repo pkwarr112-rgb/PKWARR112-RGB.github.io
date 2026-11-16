@@ -4,17 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HAKOD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Oswald:wght@500&display=swap" rel="stylesheet">
     <style>
         @media (min-width: 1001px) {
         body {
             background-color: whitesmoke;
         }
 
+
+            
         h1 {
-            font-size: 4.5vw;
-            text-align: left;
-            margin-top: 0.2%;
+        font-family: "Oswald", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 4.5vw;
+        text-align: left;
+        margin-top: 0.2%;
         }
+
+        
+
+        
+       
 
         .hr1 {
             border: black, 0.01vw, solid;
@@ -25,8 +43,8 @@
 
         #hako {
             text-align: center;
-            margin-top: 13%;
-            font-size: 4vw;
+            margin-top: 5%;
+            font-size: 5vw;
             animation-duration: 2s;
             animation-name: hakod;
             text-shadow: 2px 2px 2px black; 
@@ -38,7 +56,7 @@
            }
 
            to {
-            margin-top: 13%;
+            margin-top: 5%;
            }
                 
             
@@ -200,6 +218,34 @@
             box-shadow: 0px 0px 20px black;
         }
 
+        #hakof {
+            display: none;
+        }
+
+        
+
+
+        .your {
+            font-family: "Do Hyeon", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .eg {
+           font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            
+        }
+
+        .elg {
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+        }
+
 
        
 
@@ -223,7 +269,106 @@
         #rodi {
             margin-top: -10%;
         }
-/*구매 사이트 만들고 모바일 버전 만들기*/
+
+        #ha {
+            display: none;
+        }
+
+        #mob {
+            display: none;
+        }
+    }
+
+/*구매 사이트 만들고 모바일 버전 만들기 모바일 경계선*/
+
+      @media (max-width: 500px) {
+        body {
+            background-color: whitesmoke;
+        }
+        .di2 {
+            display: none;
+        }
+
+        #roro {
+            width: 20vw;
+
+        }
+
+        .hr1 {
+            display: none;
+        }
+
+        
+        #titl {
+            display: none;
+        }
+
+        #ha {
+            margin-top: 20%;
+            font-size: 12vw;
+            text-align: center;
+        }
+
+        #hako {
+            text-align: center;
+            font-size: 7vw;
+            margin-top: 20%;
+        }
+
+        #hdf {
+            text-align: center;
+            font-size: 6vw;
+            margin-top: -5%;
+        }
+
+        #gogo {
+            display: none;
+        }
+
+        #ow {
+            margin-top: 80%;
+            font-size: 7vw;
+        }
+
+        #dd {
+            width: 95%;
+            height: 22vw;;
+            border: black, solid, 0.1vw;
+            display: inline-block;
+            overflow: scroll;
+
+        }
+
+        .imgee {
+            width: 20vw;
+            height: 20vw;
+        }
+
+       #mob {
+            margin-top: 30%;
+       }
+
+       #lell {
+            background-color: black;
+            width: 24vw;
+            height: auto;
+            color: white;
+            text-align: center;
+            border-radius: 0.5rem;
+            margin-top: -2%;
+
+       }
+}
+
+
+        
+
+        
+
+
+
+        
+
 
 
 
@@ -238,9 +383,10 @@
       
 
 
-    }
+    
 
     </style>
+    
 </head>
 <body>
     
@@ -251,13 +397,18 @@
     </div>
     <!--귀찮아귀찮아귀찮아귀찮아귀찮아귀찮아아아아아어라어링ㄴ;ㅏㅓ란ㅁ;ㅣㅓㄻㄴㅇ;ㅏㅣ렁ㅁ나;ㅣ렁ㄴ마ㅣ;-->
     <div class="cir"></div>
-    <h1>HAKOD</h1>
+    <div id="titt">
+    <h1 id="titl"><strong>HAKOD</strong></h1>
+    
+    </div>
     <hr class="hr1">
     <div id="rodi">
         <img src="c:\Users\user\OneDrive\사진\hako.jpg" id="roro">
-        <h2 id="hako">HAKOD, 당신이 원하는 티셔츠</h2>
-        <h4 id="hdf">"HAKOD에 오신것을 환영합니다"</h4>
+        <h1 id="ha"><strong>HAKOD</strong></h1>
+        <h2 id="hako"><span class="elg eg">HAKOD</span>, <span class="your">당신이 원하는 티셔츠</span></h2>
+        <h4 id="hdf"><span class="elg">HAKOD</span><span class="your">에 오신것을 환영합니다</span></h4>
     </div>
+    <hr id="mob">
 
 
     
@@ -265,8 +416,9 @@
         
     
     
-    <h2 id="ow">HAKOD, 오직 간편함만</h2>
+    <h2 id="ow"><span class= "elg">HAKOD</span>, 오직 간편함만</h2>
     <div id="gogo" onclick="window.location='하코드구매.html'"><strong><p id="sel">구매하기</p></strong></div>
+    <div id="lell" onclick="window.location='하코드구매.html'"><p id="selling"><strong>구매하기</strong></p></div>
     <div id="dd">
         <img src="임시.jpg" class="imgee">
         <img src="임시.jpg" class="imgee">
@@ -276,7 +428,7 @@
         <img src="임시.jpg" class="imgee">
         <img src="임시.jpg" class="imgee">
     </div>
-    <h2 id="pls">HAKOD, 다양한 티셔츠</h2>
+    <h2 id="pls"><span class="elg">HAKOD</span>, 다양한 티셔츠</h2>
     <div id="hed">
     <img src="임시.jpg" alt="이미지 로딩중" id="hello"> <!--여기에 티셔츠 모아 놓은 사진-->
     </div>
