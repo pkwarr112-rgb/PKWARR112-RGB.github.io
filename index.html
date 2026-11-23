@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Oswald:wght@500&display=swap" rel="stylesheet">
     <style>
-        @media (min-width: 1001px) {
+        @media (min-width: 1300px) {
         body {
             background-color: whitesmoke;
         }
@@ -277,6 +277,26 @@
         #mob {
             display: none;
         }
+
+        #selling {
+            display: none;
+        }
+
+        #mo {
+            display: none;
+        }
+
+        #lelll {
+            display: none;
+        }
+
+        #mobill {
+            display: none;
+        }
+
+        #sed {
+            display: none;
+        }
     }
 
 /*구매 사이트 만들고 모바일 버전 만들기 모바일 경계선*/
@@ -358,6 +378,73 @@
             margin-top: -2%;
 
        }
+
+       #pls {
+        text-align: left;
+        font-size: 7vw;
+        margin-top: 10%;
+
+       }
+       
+       #mobim {
+        width: 90vw;
+        height: 30vw;
+        border: black, 0.1vw, solid;
+        display: flex;
+       }
+
+       #mo {
+        height: auto;
+        width: 90vw;
+        
+       }
+
+       #hed {
+        display: none;
+       }
+
+       #let {
+        display: none;
+       }
+
+       #lets {
+        display: none;
+       }
+
+       #lelll {
+        border: black, solid, 0.1vw;
+        height: 10vw;
+        background-color: beige;
+        border-radius: 0.5rem;
+        display: flex;
+        margin-top: 15%;
+        margin-bottom: 5%;
+       }
+
+       #fin {
+        margin: auto;
+        font-size: 7vw;
+
+       }
+
+       #sed {
+        font-size: 9vw;
+        position: fixed;
+        right: 0;
+        z-index: -1;
+        background-color: white;
+        border-radius: 50%;
+        width: 15vw;
+        display: flex;
+       }
+
+       #설정 {
+        margin: auto;
+       }
+
+       
+       
+       
 }
 
 
@@ -389,6 +476,11 @@
     
 </head>
 <body>
+
+    <div id="mobill">
+        <div id="sed"><p id="설정">☰</p></div>
+        <div id="very"></div>
+    </div>
     
     <div class="di2">
         <p class="p2"><strong>HAKOD 중요 소식</strong></p> 
@@ -432,8 +524,16 @@
     <div id="hed">
     <img src="임시.jpg" alt="이미지 로딩중" id="hello"> <!--여기에 티셔츠 모아 놓은 사진-->
     </div>
+    <div id="mobim">
+        <img src="임시.jpg" alt="이미지 로딩중" id="mo">
+
+    </div>
     <div id="lets">
         <h2 id="let" onclick="window.location='하코드구매.html'"><strong>지금 바로 구매하러 가기</strong></h2>
+    </div>
+
+    <div id="lelll">
+        <h2 id="fin">지금 바로 티셔츠 찾기</h2>
     </div>
 
    
@@ -441,7 +541,7 @@
 
 
     <script>
-
+        let stti = document.getElementById("설정");
     </script>
 </body>
 </html>
