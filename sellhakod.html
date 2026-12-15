@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAKOD 구매 사이트</title>
+    <style>
+        @media (min-width: 1340px) {
+        #tit {
+            text-align: center;
+            margin-top: 3%;
+            font-size: 3vw;
+        }
+
+        body {
+            background-color: whitesmoke;
+        }
+
+        #hakod-rogo {
+            width: 10vw;
+            margin-top: -10%;
+        }
+
+        #main-dv {
+            display: grid;
+            margin-top: 10%;
+            grid-template-columns: repeat(3, 30vw);
+            gap: 2vw;
+            margin-left: 12%;
+            width: 100%;
+            height: auto;
+            background-position: center, center;
+        }
+
+        .main-img {
+            width: 24vw;
+            height: 34vw; 
+
+            background-position: center, center;
+            cursor: pointer;
+        }
+
+        .main-p {
+            margin-top: -0.3%;
+            font-size: 1.3vw;
+        }
+
+        #head-div {
+            background: url(임시.jpg);
+            width: 95%;
+            height: 25vw;
+            background-size: cover;
+            background-position: center, center;
+            margin: auto;
+        }
+
+        #scroll-dv {
+            width: 9vw;
+            height: auto;
+            background-color: white;
+        }
+
+        .left-p {
+            font-size: 1.5vw;
+            margin-top: 40%;
+        }
+
+       
+
+        .check {
+            font-size: 1.2rem;
+            display: flex;
+        }
+
+        
+
+
+        
+        
+    
+
+
+     
+    }
+
+    @media (max-width: 475px) {
+        #tit {
+            text-align: end;
+            font-size: 10vw;
+            margin-right: 2%;
+        }
+
+        body {
+            background-color: whitesmoke;
+        }
+
+        #hakod-rogo {
+            width: 30vw;
+            height: auto;
+            margin-top: -85%;
+        }
+
+        #head-div {
+            background: url(임시.jpg);
+            width: 100%;
+            height: 70vw;
+            background-size: cover;
+            background-position: center, center;
+            margin: 0;
+            margin-top: 15%;
+            box-shadow: 4px -4px 6px 12px rgba(0, 0, 0, 0.1),
+             0px 2px 4px -2px rgba(0, 0, 0, 0.06);
+        }
+
+         #scroll-dv {
+            width: 100%;
+            height: auto;
+            background-color: white;
+        }
+        
+        .left-p {
+            font-size: 1.2rem;
+            margin-top: 45%;
+            margin-left: 2%;
+        }
+
+       
+
+        .check {
+            font-size: 1.2rem;
+            display: flex;
+            margin-top: 1%;
+        }
+
+         #main-dv {
+            display: grid;
+            margin-top: 15%;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5vw;
+            margin-left: auto;
+            width: 100%;
+            height: auto;
+            background-position: center, center;
+        }
+
+        .main-img {
+            aspect-ratio: 1/1;
+            width: 47vw;
+            background-position: center, center;
+            cursor: pointer;
+        }
+
+        .main-p {
+            font-size: 5vw;
+            margin-top: -2%;
+        }
+    }
+    </style>
+</head>
+<body>
+    <header>
+    <h1 id="tit">티셔츠 시리즈</h1>
+    <img src = "hako.jpg" alt="hakod 로고를 불러오는중" id="hakod-rogo">
+    <div id="head-div">
+
+    </div>
+    </header>
+
+    <div id="scroll-dv">
+        <div id="lable-div">
+        <p class="left-p"><strong>성별</strong></p>
+        <lbael class="check" id="he-check"><input type="checkbox" name="남성" value="남자">남성</lbael>
+        <lbael class="check" id="she-check"><input type="checkbox" name="여성" value="여자">여성</lbael>
+        </div>
+        <hr>
+    </div>
+
+    <div id="main-dv">
+        <div class="main-div-img he-c" onclick="window.location.href='구매페이지.html'">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(남)</strong><br>11,990원</p>
+        </div>
+
+        <div class="main-div-img he-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(남)</strong><br>11,990원</p>
+        </div>
+
+         <div class="main-div-img he-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(남)</strong><br>11,990원</p>
+        </div>
+
+        <div class="main-div-img he-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(남)</strong><br>11,990원</p>
+        </div>
+
+        <div class="main-div-img he-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(남)</strong><br>11,990원</p>
+        </div>
+
+         <div class="main-div-img he-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(남)</strong><br>11,990원</p>
+        </div>
+
+        <!--남성여성 경계선-->
+
+        <div class="main-div-img she-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(여)</strong><br>11,990원</p>
+        </div>
+
+       <div class="main-div-img she-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(여)</strong><br>11,990원</p>
+        </div>
+
+        <div class="main-div-img she-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(여)</strong><br>11,990원</p>
+        </div>
+
+       <div class="main-div-img she-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(여)</strong><br>11,990원</p>
+        </div>
+
+       <div class="main-div-img she-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(여)</strong><br>11,990원</p>
+        </div>
+
+         <div class="main-div-img she-c">
+        <img src="임시.jpg" alt="임시이미지" class="main-img">
+        <p class="main-p"><strong>HAKOD 옷(여)</strong><br>11,990원</p>
+        </div>
+
+    </div>
+    
+    <script>
+        let hc = document.getElementById('he-check');
+        let sc = document.getElementById('she-check');
+
+        let her = document.getElementsByClassName('she-c');
+        let his = document.getElementsByClassName('he-c');
+            hc.addEventListener('change', go);
+            sc.addEventListener('change', goo)
+
+            function go() {
+                for(let herf = 0; herf < her.length; herf++) {
+                    if (hc.querySelector('input').checked) {
+                        her[herf].style.display = 'none';   //이거 기억해 이거 기억해 이거하려고 20분걸렸다 엑시아개이쁨!!!
+                    }else {
+                        her[herf].style.display = 'block';
+                    }
+                }
+            }
+
+            function goo() {
+                for(let hisf = 0; hisf < his.length; hisf++) {
+                    if (sc.querySelector('input').checked) {
+                        his[hisf].style.display = 'none';
+                    }else {
+                        his[hisf].style.display = 'block';
+                    }
+                }
+            }
+
+
+        
+    </script>
+</body>
+</html>
