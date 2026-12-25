@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAKOD 고오옹식 사이트</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Oswald:wght@500&display=swap" rel="stylesheet">
+    <style>
+        @media (min-width: 1300px) {
+        body {
+            background-color: whitesmoke;
+        }
+
+
+            
+        h1 {
+        font-family: "Oswald", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 4.5vw;
+        text-align: left;
+        margin-top: 0.2%;
+        }
+
+        
+
+        
+       
+
+        .hr1 {
+            border: black, 0.01vw, solid;
+            margin-top: -2.9%;
+            width: 100%;
+
+        }
+
+        #hako {
+            text-align: center;
+            margin-top: 5%;
+            font-size: 5vw;
+            animation-duration: 2s;
+            animation-name: hakod;
+            text-shadow: 2px 2px 2px black; 
+        }
+
+        @keyframes hakod {
+           from {
+            margin-top: 9%;
+           }
+
+           to {
+            margin-top: 5%;
+           }
+                
+            
+        }
+
+        .di2 {
+            width: 100%;
+            height: 2vw;
+            background-color: black;
+            margin-top: 0%;
+            cursor: pointer;
+        }
+
+        .p2 {
+            color: white;
+            font-size: 1.2vw;
+            display: flex;
+            justify-content: center;
+            margin-top: 0.5%;
+        }
+
+        #sho {
+            width: 9vw;
+            height: auto;
+            background-color: black;
+            margin-top: 50%;
+            border-radius: 0.5rem;
+        }
+
+        .di3 {
+            width: 100%;
+            height: 2vw;
+            background-color: black;
+            margin:0;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.5s 0.5s; /* 나중에 응용하기 */
+        }
+
+        .di2:hover .di3 {
+            display: block;
+            opacity: 1;
+            transition-delay: 0s;
+        }
+        
+
+       /* #one {
+            border-radius: 1rem;
+            width: 50vw;
+            height: 30vh;
+            margin-left: 25%;
+            animation-name: hdh;
+            animation-duration: 1s;
+
+        }
+            */
+
+        
+
+        #hdf {
+            text-align: center;
+            margin-top: -4%;
+            font-size: 3vw;
+        }
+
+        #hdhd {
+            text-align: center;
+            font-size: 2vw;
+            margin-top: -8%;
+        }
+        @keyframes hdh {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        #dd {
+            background-color: white;
+            width: 100%;
+            height: 15vw;
+            margin-bottom: 5%;
+            overflow: scroll;
+            display: inline-block;
+            border: black, 0.1vw, solid;
+            border-radius: 1rem;
+        }
+
+        #back {
+            background-color: black;
+        }
+
+        .imgee {
+            height: 14vw;
+            width: 12vw;
+            border: white, 0.4vw, solid;
+            cursor: pointer;
+        }
+
+        #two {
+            text-align: center;
+            margin-top: -7%;
+            font-size: 2vw;
+        }
+
+        .cir {
+            height: 100%;
+            width: 2vw;
+            background-color: black;
+        }
+
+        #ow {
+            margin-top: 50%;
+            margin-bottom: -2%;
+            font-size: 3vw;
+        }
+
+        #pls {
+            font-size: 4vw;
+            margin-top: -40%;
+            text-align: left;
+            margin-left: 13%;
+            text-shadow: 2px 2px 2px black;
+        }
+
+        #hello {
+            width: 80%;
+            height: 70vh;
+            display: flex;
+            margin: auto;
+            margin-top: 30%;
+            box-shadow:  5px 5px 5px black;
+            
+        }
+        #hed {
+            width: 100%;
+            height: 22vw;
+        }
+
+        #wilf {
+           font-size: 3vw;
+           margin-top: 10%;
+        }
+
+        #gogo {
+            width: 7vw;
+            height: 2vw;
+            background-color: black;
+            border: solid, 0.1vw, black;
+            border-radius: 1rem;
+            text-align: center;
+            margin-left: 90%;
+            margin-bottom: 1%;
+            font-size: 1.2vw; /*나중에 transition 배워오기*/
+        }
+        
+        #let {
+            text-align: center;
+            font-size: 2vw;
+            color: white;
+            margin-left: auto;
+        }
+
+        #lets {
+            width: 40vw;
+            height: 6vw;
+            margin-left: 10%;
+            margin-top: 35%;
+            cursor: pointer;
+        }
+
+        #hakof {
+            display: none;
+        }
+
+        
+
+
+        .your {
+            font-family: "Do Hyeon", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+
+        .eg {
+           font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            
+        }
+
+        .elg {
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+        }
+
+
+       
+
+       
+            
+        
+
+        #sel {
+            margin: auto;
+            color: white;
+            cursor: pointer;
+            
+        }
+
+        #roro {
+            width: 10vw;
+            height: 10vw;
+            margin-top: 10%;
+        }
+
+        #rodi {
+            margin-top: -10%;
+        }
+
+        #ha {
+            display: none;
+        }
+
+        #mob {
+            display: none;
+        }
+
+        #selling {
+            display: none;
+        }
+
+        #mo {
+            display: none;
+        }
+
+        #lelll {
+            display: none;
+        }
+
+        #mobill {
+            display: none;
+        }
+
+        #sed {
+            display: none;
+        }
+
+        #ste {
+            display: none;
+        }
+
+        #sedd {
+            display: none;
+        }
+
+        #sedTwo {
+            display: none;
+        }
+
+        #elgf {
+
+            display: none;
+        }
+
+        #plsm {
+            display: none;
+        }
+    }
+
+/*구매 사이트 만들고 모바일 버전 만들기 모바일 경계선*/
+
+      @media (max-width: 768px) {
+        body {
+            background-color: whitesmoke;
+        }
+        .di2 {
+            display: none;
+        }
+
+        #roro {
+            width: 24vw;
+
+        }
+
+        .hr1 {
+            display: none;
+        }
+
+        
+        #titl {
+            display: none;
+        }
+
+        .elgf {
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        #ha {
+            margin-top: 20%;
+            font-size: 17vw;
+            text-align: center;
+            animation-name: titled;
+            animation-duration: 1.5s;
+            font-family: "Oswald", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        @keyframes titled {
+            from {
+                opacity: 0%;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        #pls {
+            display: none;
+        }
+
+
+
+        #hako {
+            text-align: center;
+            font-size: 7vw;
+            margin-top: 15%;
+            display: none;
+        }
+
+
+        #hdf {
+            text-align: center;
+            font-size: 7.2vw;
+            margin-top: -13%;
+        }
+          
+
+        #gogo {
+            display: none;
+        }
+
+        #ow {
+            margin-top: 125%;
+            font-size: 8vw;
+        }
+
+        #dd {
+            width: 100%;
+            height: 24vw;;
+            border: none;
+            display: inline-block;
+            overflow: scroll;
+
+        }
+
+        .imgee {
+            width: 24vw;
+            height: 20vw;
+        }
+
+       #mob {
+            margin-top: 30%;
+            box-shadow: 0px 0px 5px black;
+       }
+
+       #lell {
+            background-color: black;
+            width: 24vw;
+            height: auto;
+            color: white;
+            text-align: center;
+            border-radius: 0.5rem;
+            margin-top: -2%;
+
+       }
+
+       #plsm {
+        font-size: 8.5vw;
+        margin-top: -30%;
+        text-align: left;
+        margin-left: 2%;
+        animation-name: plsman;
+        animation-duration: 2s;
+        text-shadow: 0px 0px 1.5px black;
+
+       }
+
+       @keyframes plsman {
+        from {
+            opacity: 0;
+
+        }
+        to {
+            opacity: 1;
+        }
+        
+       }
+       
+       #mobim {
+        width: 90vw;
+        height: 30vw;
+        border: black, 0.1vw, solid;
+        border: none;
+        margin: auto;
+       }
+
+       #mo {
+        height: 86vw;
+        width: 100%;
+        border: none;
+        box-shadow: 0px 0px 5px black;
+        animation-name: moa;
+        animation-duration: 2s;
+        margin-top: 30%;
+       }
+
+       @keyframes moa {
+        from {
+            opacity: 0;
+        }
+
+        to {
+            opacity: 1;
+        }
+        
+       }
+
+       #hed {
+        display: none;
+       }
+
+       #let {
+        display: none;
+       }
+
+       #lets {
+        display: none;
+       }
+
+       #lelll {
+        border: black, solid, 0.1vw;
+        height: 10vw;
+        background-color: beige;
+        border-radius: 0.5rem;
+        display: flex;
+        margin-top: 15%;
+        margin-bottom: 5%;
+       }
+
+       #fin {
+        margin: auto;
+        font-size: 7vw;
+
+       }
+
+       #sed {
+        font-size: 9vw;
+        margin-top: 20%;
+        margin-right: 90%;
+        right: 0;
+        z-index: -1;
+        width: 15vw;
+        display: flex;
+        border: none;
+        background: whitesmoke;
+        cursor: pointer;
+        padding: 48px, 48px;
+       }
+
+       #설정 {
+        margin: auto;
+       }
+
+       #sedTwo {
+        background-color: white;
+        border: black, solid, 1px;
+        width: 30vw;
+        height: 100vw;
+        margin-top: 10%;
+        margin-left: 66%;
+        position: fixed;
+        z-index: 10;
+        display: none;
+        box-shadow: 0px 0px 5px black;
+       }
+
+       #sedd {
+        margin-left: 34.5%;
+        background-color: white;
+        border: black, solid, 1px;
+        width: 30vw;
+        height: 100vw;
+        margin-top: 10%;
+        position: fixed;
+        z-index: 10;
+        display: none;
+        box-shadow: 0px 0px 5px black;
+       }
+
+
+       #mobill {
+        display: inline-block;
+        gap: 10vw;
+       }
+
+       .heyd {
+        font-size: 6vw;
+        text-align: center;
+       }
+
+       /*#back {
+        background-color: blue;
+       }
+        */
+
+
+       /*안젤리나 더 멜로우 위시 angelina the mellow wish*/
+
+     
+
+       
+
+       
+       
+       
+}
+
+
+        
+
+        
+
+
+
+        
+
+
+
+
+
+
+        
+
+
+
+       
+
+      
+
+
+    
+
+    </style>
+    
+</head>
+<body id="body1">
+
+    <div id="mobill">
+        <button id="sed"><p id="설정" onclick="opn()">☰</p></button>
+        <div id="sedTwo"><p class="heyd"><strong>HAKOD<br> 오픈 안내</strong></p></div>
+        <div id="sedd"><p class="heyd"><strong>HAKOD <br>공지 사항</strong></p></div>
+    </div>
+    
+    <div class="di2">
+        <p class="p2"><strong>HAKOD 중요 소식</strong></p> 
+        <div class="di3" href="#"><p class="p2"><strong>HAKOD 오픈 안내</strong></p></div>
+        <div class="di3" href="#"><p class="p2"><strong>HAKOD 공지 사항</strong></p></div>
+    </div>
+    <!--귀찮아귀찮아귀찮아귀찮아귀찮아귀찮아아아아아어라어링ㄴ;ㅏㅓ란ㅁ;ㅣㅓㄻㄴㅇ;ㅏㅣ렁ㅁ나;ㅣ렁ㄴ마ㅣ;-->
+    <div class="cir"></div>
+    <div id="titt">
+    <h1 id="titl"><strong>HAKOD</strong></h1>
+    
+    </div>
+    <hr class="hr1">
+    <div id="rodi">
+        <img src="hako.jpg" id="roro">
+        <h1 id="ha"><strong>HAKOD</strong></h1>
+        <h2 id="hako"><span class="elg eg">HAKOD</span>, <span class="your">당신이 원하는 티셔츠</span></h2>
+        <h4 id="hdf"><span class="elg">HAKOD</span><span class="your">에 오신것을 환영합니다</span></h4>
+    </div>
+    <hr id="mob">
+
+
+    
+        
+        
+
+  <div id="back">
+    <div id="hed">
+        
+    <img src="임시.jpg" alt="이미지 로딩중" id="hello">
+    <!--여기에 티셔츠 모아 놓은 사진--> 
+         <h2 id="pls"><span class="elg">HAKOD</span>, 다양한 티셔츠</h2>
+    <div id="lets">
+        <div id="sho">
+        <h2 id="let" onclick="window.location='하코드구매.html'"><strong>구매하기</strong></h2>
+        </div>
+    </div>
+    </div>
+</div>
+</div>
+    <div id="mobim">
+        <img src="임시.jpg" alt="이미지 로딩중" id="mo" onclick = "window.location = '하코드구매.html'">
+        <h2 id="plsm"><span class="elgg">HAKOD</span><br> 다양한 티셔츠</h2>
+
+    </div>
+  <!--  <div id="lets">
+        <h2 id="let" onclick="window.location='하코드구매.html'"><strong>구매하기</strong></h2>
+    </div>
+-->
+
+     
+    <h2 id="ow"><span class= "elg">HAKOD</span>, 오직 간편함만</h2>
+    <div id="gogo" onclick="window.location='하코드구매.html'"><strong><p id="sel">구매하기</p></strong></div>
+    <div id="lell" onclick="window.location='하코드구매.html'"><p id="selling"><strong>구매하기</strong></p></div>
+    <div id="dd">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+        <img src="임시.jpg" class="imgee">
+    </div>
+
+    <div id="lelll">
+        <h2 id="fin">지금 바로 티셔츠 찾기</h2>
+    </div>
+
+
+   
+
+
+
+    <script>
+        function opn() { 
+           var set = document.getElementById('sedTwo');
+           var sett = document.getElementById('sedd');
+           var body = document.getElementById('body1');
+           var sd = document.getElementById('설정');
+
+           if (set.style.display === 'none') {
+            set.style.display = 'block';
+            sett.style.display = 'block';
+            sd.innerHTML = '✖';
+           // body.style.display = 'none';
+           }
+           else {
+            set.style.display = 'none';
+            sett.style.display = 'none';
+            sd.innerHTML = '☰';
+           // body.style.display = 'block';
+           }
+
+
+        }
+    </script>
+</body>
+</html>
