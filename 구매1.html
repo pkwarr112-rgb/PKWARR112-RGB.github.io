@@ -5,145 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HAKOD 상품 페이지</title>
-    <style>
-        @media (min-width: 1340px) {
-           body {
-            background-color: whitesmoke;
-           }
+    <link rel="stylesheet" href="mains.css">
 
-           .main-img {
-            object-fit: contain;
-            background-position: center;
-            aspect-ratio: 16/9;
-            width: 60%;
-            height: auto;
-            margin-top: 5%;
-            margin-left: -4%;
-            display: block;
-           }
-
-           #rogo {
-            width: 10vw;
-           }
-
-           #main-div {
-            display: flex;
-           }
-
-
-           #sell-div {
-            width: 40vw; height: auto;
-            background-color: white;
-            color: black;
-            display: flex;
-           }
-
-           #div3 {
-            justify-items: right;
-            margin-top: -33.9%;
-           }
-
-           .hakod-p {
-            margin-left: 2%;
-            font-size: 3rem;
-            margin-top: -0.2%;
-           }
-
-           .mai-span {
-            font-size: 2rem;
-            margin-top: -10%;
-           }
-
-           .b  {
-            background: black;
-            color: white;
-            width: 7vw;
-            height: 2.5vw;
-            border-radius: 0.9rem;
-            text-align: center;
-            font-size: 1vw;
-            cursor: pointer;
-            display: flex;
-            margin-bottom: 10%;
-           }
-
-           
-
-           #ma-span {
-            margin: auto;
-            display: block;
-           }
-
-           #grid-div {
-            margin: auto;
-            margin-top: 40%;
-            margin-left: -5%;
-            display: grid;
-            grid-template-columns: repeat(2, auto);
-            gap: 2vw;
-           }
-
-           .d {
-            background-color:cornsilk;
-            color: black;
-            border: black, solid, 1px;
-           }
-
-           .next-button {
-            border: none;
-            background-color: black;
-            color: white;
-            font-size: 1.2vw;
-            cursor: pointer;
-            position: relative;
-            z-index: 1;
-            width: auto;
-            height: auto;
-            padding: auto;
-           }
-
-           .next-p{
-            color: white;
-           }
-
-           #main-img-two {
-            display: none;
-           }
-
-           .next-button2 {
-            display: none;
-           }
- 
-    
-
-
-
-
-
-
-
-           
-
-
-
-           
-
-           
-        }
-    </style>
 </head>
 <body>
-    <header><img src="hako.jpg" alt="hakod이미지" id="rogo"></header>
+    <header><img src="hako.jpg" alt="hakod이미지" id="rogo" onclick="window.location.href = 'index.html'"></header>
     <hr>
     
 
     <div id="main-div">
         <button class="next-button"><p class="next-p">다음</p></button>
         <button class="next-button2 next-button"><p class="next-p2 next-p">이전</p></button>
-
         <img src="임시.jpg" alt="임시 이미지메인 옷 이미지" class="main-img">
         <img src="c:\Users\user\OneDrive\사진\다음.jpg" alt="임시 이미지메인 옷 이미지" class="main-img" id="main-img-two">
-    </div>
     </div>
 
     
@@ -154,8 +28,8 @@
             
         <div id="grid-div">
             
-        <div type="button" class="b"><span id="ma-span" onclick="window.location.href='구매창.html'">구매하기</span></div>
-        <div type="button" class="b d"><span id="ma-span">장바구니에 넣기</span></div>  <!--evdd-->
+        <div type="button" class="b"><span id="ma-span">구매하기</span></div>
+       <!-- <div type="button" class="b d"><span id="ma-span">장바구니에 넣기</span></div>-->
         
         </div>
     </div>
