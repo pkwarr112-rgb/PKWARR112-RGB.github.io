@@ -34,7 +34,7 @@ function go() {
 
   
 
-   got.addEventListener("click", gosd)
+   got.addEventListener("click", gosd);
 
     function gosd() {
         if(imgtwo.style.display = 'block') {
